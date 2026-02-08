@@ -1,0 +1,167 @@
+// ========================================
+// HEADER - Navigation styles
+// ========================================
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: $z-fixed;
+    background-color: rgba($color-white, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid $color-gray-200;
+    transition: all $transition-base;
+}
+
+.nav {
+    @include flex-between;
+    height: 70px;
+}
+
+.nav__logo {
+    display: flex;
+    align-items: center;
+    gap: $spacing-2;
+    font-family: $font-display;
+    font-size: $font-size-xl;
+    font-weight: $font-weight-bold;
+    color: $color-primary;
+    transition: color $transition-fast;
+    
+    &:hover {
+        color: $color-accent;
+    }
+}
+
+.nav__logo-icon {
+    font-size: $font-size-2xl;
+}
+
+.nav__menu {
+    @include flex-center;
+    gap: $spacing-8;
+    
+    @include md {
+        gap: $spacing-6;
+    }
+}
+
+.nav__link {
+    position: relative;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    color: $color-gray-700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: $spacing-2 0;
+    
+    &::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background-color: $color-accent;
+        transition: width $transition-base;
+    }
+    
+    &:hover,
+    &.active {
+        color: $color-primary;
+        
+        &::after {
+            width: 100%;
+        }
+    }
+}
+
+.nav__toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    padding: $spacing-2;
+    
+    @include md {
+        display: none;
+    }
+}
+
+.nav__toggle-line {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: $color-primary;
+    transition: all $transition-base;
+    
+    &:nth-child(1) {
+        transform-origin: top left;
+    }
+    
+    &:nth-child(2) {
+        opacity: 1;
+    }
+    
+    &:nth-child(3) {
+        transform-origin: bottom left;
+    }
+}
+
+// Mobile menu toggle state
+.nav__toggle.is-active {
+    .nav__toggle-line:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 0);
+    }
+    
+    .nav__toggle-line:nth-child(2) {
+        opacity: 0;
+        transform: scaleX(0);
+    }
+    
+    .nav__toggle-line:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, 0);
+    }
+}
+
+// Mobile menu
+@media (max-width: 767px) {
+    .nav__menu {
+        position: fixed;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        background-color: $color-white;
+        padding: $spacing-4 0;
+        box-shadow: $shadow-lg;
+        transform: translateY(-100%);
+        opacity: 0;
+        visibility: hidden;
+        transition: all $transition-base;
+    }
+    
+    .nav__menu.is-active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    .nav__item {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nav__link {
+        display: block;
+        padding: $spacing-4 0;
+    }
+}
+
+// Scroll effect
+.header.is-scrolled {
+    height: 60px;
+    box-shadow: $shadow-md;
+}

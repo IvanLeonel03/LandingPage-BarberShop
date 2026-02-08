@@ -1,0 +1,53 @@
+// ========================================
+// FUNCTIONS - Helper functions
+// ========================================
+
+// Convert pixels to rem
+@function rem($pixels, $base: 16) {
+    @return ($pixels / $base) * 1rem;
+}
+
+// Convert pixels to em
+@function em($pixels, $base: 16) {
+    @return ($pixels / $base) * 1em;
+}
+
+// Get color from palette
+@function color($color-name, $tone: 'base') {
+    @return map-get(map-get($colors, $color-name), $tone);
+}
+
+// Get value from spacing scale
+@function spacing($size) {
+    @return map-get($spacing-scale, $size);
+}
+
+// Get breakpoint value
+@function breakpoint($size) {
+    @return map-get($breakpoints, $size);
+}
+
+// Clamp value between min and max (renamed to avoid CSS conflict)
+@function clamp-value($value, $min, $max) {
+    @return if($value > $max, $max, if($value < $min, $min, $value));
+}
+
+// Darken color
+@function darken($color, $amount) {
+    @return rgba(darken($color, $amount), 1);
+}
+
+// Lighten color
+@function lighten($color, $amount) {
+    @return rgba(lighten($color, $amount), 1);
+}
+
+// Tint color (mix with white)
+@function tint($color, $percentage) {
+    @return mix($color, white, 100% - $percentage);
+}
+
+// Shade color (mix with black)
+@function shade($color, $percentage) {
+    @return mix($color, black, 100% - $percentage);
+}

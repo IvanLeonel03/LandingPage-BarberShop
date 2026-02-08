@@ -1,0 +1,85 @@
+// ========================================
+// CARDS - Card component styles
+// ========================================
+
+.service-card {
+    @include card-base;
+    padding: $spacing-6;
+    text-align: center;
+    border: 1px solid $color-gray-100;
+    
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: $shadow-xl;
+    }
+}
+
+.service-card__icon {
+    font-size: $font-size-4xl;
+    margin-bottom: $spacing-4;
+}
+
+.service-card__title {
+    font-size: $font-size-xl;
+    margin-bottom: $spacing-2;
+}
+
+.service-card__description {
+    font-size: $font-size-sm;
+    color: $color-gray-600;
+    margin-bottom: $spacing-4;
+    line-height: $line-height-relaxed;
+}
+
+.service-card__price {
+    display: inline-block;
+    font-family: $font-display;
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-bold;
+    color: $color-accent;
+}
+
+// Testimonial card
+.testimonial {
+    background-color: $color-white;
+    padding: $spacing-6;
+    border-radius: $border-radius-lg;
+    box-shadow: $shadow-md;
+    
+    @include md {
+        padding: $spacing-8;
+    }
+}
+
+.testimonial__text {
+    font-style: italic;
+    color: $color-gray-700;
+    margin-bottom: $spacing-4;
+    line-height: $line-height-relaxed;
+    
+    &::before {
+        content: '"';
+        font-size: $font-size-4xl;
+        color: $color-accent;
+        line-height: 0;
+        vertical-align: -0.4em;
+        margin-right: $spacing-1;
+    }
+}
+
+.testimonial__footer {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-1;
+}
+
+.testimonial__author {
+    font-weight: $font-weight-bold;
+    color: $color-primary;
+    font-style: normal;
+}
+
+.testimonial__stars {
+    color: $color-accent;
+    font-size: $font-size-lg;
+}

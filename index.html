@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Barbería profesional - Estilo y tradición en cada corte">
+    <title>NvJ | BarberShop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <span class="nav__logo-icon">✂</span>
+                BarberShop
+            </a>
+            
+            <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú">
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+            </button>
+            
+            <ul class="nav__menu" id="nav-menu">
+                <li class="nav__item">
+                    <a href="#home" class="nav__link">Inicio</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#services" class="nav__link">Servicios</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#about" class="nav__link">Nosotros</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#contact" class="nav__link">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero__overlay"></div>
+            <div class="hero__content container">
+                <h1 class="hero__title">BarberShop<br><span class="hero__title--highlight">NvJ</span></h1>
+                <p class="hero__description">
+                    Donde cada corte cuenta una historia. Experimenta la excelencia en barbería clásica y moderna.
+                </p>
+                <a href="#contact" class="btn btn--primary">Reservar Cita</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="section__title">Nuestros Servicios</h2>
+                <p class="section__subtitle">Calidad premium para tu imagen</p>
+                
+                <div class="services__grid">
+                    <article class="service-card">
+                        <div class="service-card__icon">💈</div>
+                        <h3 class="service-card__title">Corte Clásico</h3>
+                        <p class="service-card__description">
+                            Corte tradicional con navaja, incluye diseño y acabado con productos premium.
+                        </p>
+                        <span class="service-card__price">$15000</span>
+                    </article>
+                    
+                    <article class="service-card">
+                        <div class="service-card__icon">💈🪒</div>
+                        <h3 class="service-card__title">Barba y Afeitado</h3>
+                        <p class="service-card__description">
+                            Afeitado clásico con toallas calientes y tratamiento hidratante para barba.
+                        </p>
+                        <span class="service-card__price">$10000</span>
+                    </article>
+                    
+                    <article class="service-card">
+                        <div class="service-card__icon">💈✨</div>
+                        <h3 class="service-card__title">Tratamiento Premium</h3>
+                        <p class="service-card__description">
+                            Paquete completo: corte, barba, masajes faciales y productos de spa.
+                        </p>
+                        <span class="service-card__price">$25000</span>
+                    </article>
+                    
+                    <article class="service-card">
+                        <div class="service-card__icon">💈👶</div>
+                        <h3 class="service-card__title">Corte Infantil</h3>
+                        <p class="service-card__description">
+                            Cortes especiales para los más pequeños en un ambiente divertido.
+                        </p>
+                        <span class="service-card__price">$10000</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about__content">
+                    <div class="about__text">
+                        <h2 class="section__title">Nuestra Historia</h2>
+                        <p class="about__paragraph">
+                            Con más de 15 años de experiencia, La Barbería ha sido el lugar de encuentro 
+                            para caballeros que valoran la tradición y el buen gusto. Nuestro equipo de 
+                            barberos profesionales combina técnicas clásicas con las últimas tendencias.
+                        </p>
+                        <p class="about__paragraph">
+                            Creemos que un buen corte de cabello es más que un servicio, es una experiencia 
+                            que te hace sentir seguro y renovado.
+                        </p>
+                        <ul class="about__features">
+                            <li class="about__feature">
+                                <span class="about__feature-icon">✓</span>
+                                Productos premium
+                            </li>
+                            <li class="about__feature">
+                                <span class="about__feature-icon">✓</span>
+                                Barberos certificados
+                            </li>
+                            <li class="about__feature">
+                                <span class="about__feature-icon">✓</span>
+                                Ambiente tradicional
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="about__image">
+                        <div class="about__image-placeholder">
+                            <img src="img/FotoBarberia.png" alt="FotoBarberia" class="about__photo">
+                            <p>Nuestra Barbería</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section__title section__title--light">Lo que dicen nuestros clientes</h2>
+                <div class="testimonials__grid">
+                    <blockquote class="testimonial">
+                        <p class="testimonial__text">
+                            "El mejor corte de mi vida. Los barberos son verdaderos profesionales 
+                            y el ambiente es inmejorable."
+                        </p>
+                        <footer class="testimonial__footer">
+                            <cite class="testimonial__author">Carlos M.</cite>
+                            <div class="testimonial__stars">★★★★★</div>
+                        </footer>
+                    </blockquote>
+                    
+                    <blockquote class="testimonial">
+                        <p class="testimonial__text">
+                            "Increíble atención al detalle. Mi barba nunca había quedado tan bien. 
+                            ¡Totalmente recomendado!"
+                        </p>
+                        <footer class="testimonial__footer">
+                            <cite class="testimonial__author">Roberto G.</cite>
+                            <div class="testimonial__stars">★★★★★</div>
+                        </footer>
+                    </blockquote>
+                    
+                    <blockquote class="testimonial">
+                        <p class="testimonial__text">
+                            "Llevo años viniendo aquí y siempre salgo satisfecho. 
+                            Es más que una barbería, es tradición."
+                        </p>
+                        <footer class="testimonial__footer">
+                            <cite class="testimonial__author">Miguel A.</cite>
+                            <div class="testimonial__stars">★★★★★</div>
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2 class="section__title">Reserva tu Cita</h2>
+                <p class="section__subtitle">Escríbenos y te contactaremos</p>
+                
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <div class="contact__item">
+                            <span class="contact__icon">📍</span>
+                            <div>
+                                <h4>Dirección</h4>
+                                <p>Av. Principal 123, Centro Histórico</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <span class="contact__icon">📞</span>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>(555) 123-4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <span class="contact__icon">🕐</span>
+                            <div>
+                                <h4>Horarios</h4>
+                                <p>Lun - Sáb: 9:00 - 20:00</p>
+                                <p>Dom: 10:00 - 14:00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__social">
+                            <a href="#" class="contact__social-link" aria-label="Facebook">📘</a>
+                            <a href="#" class="contact__social-link" aria-label="Instagram">📷</a>
+                            <a href="#" class="contact__social-link" aria-label="WhatsApp">💬</a>
+                        </div>
+                    </div>
+                    
+                    <form class="contact__form" id="contact-form">
+                        <div class="form__group">
+                            <label for="name" class="form__label">Nombre Completo *</label>
+                            <input type="text" id="name" name="name" class="form__input" required placeholder="Juan Pérez">
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="email" class="form__label">Email *</label>
+                            <input type="email" id="email" name="email" class="form__input" required placeholder="juan@email.com">
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="phone" class="form__label">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" class="form__input" placeholder="(555) 123-4567">
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="service" class="form__label">Servicio de interés</label>
+                            <select id="service" name="service" class="form__input form__select">
+                                <option value="">Selecciona un servicio</option>
+                                <option value="corte">Corte Clásico - $25</option>
+                                <option value="barba">Barba y Afeitado - $20</option>
+                                <option value="premium">Tratamiento Premium - $45</option>
+                                <option value="infantil">Corte Infantil - $18</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="message" class="form__label">Mensaje adicional</label>
+                            <textarea id="message" name="message" class="form__input form__textarea" rows="4" placeholder="Cuéntanos más sobre tu cita..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary btn--full">
+                            <span class="btn__text">Enviar Mensaje</span>
+                            <span class="btn__loader"></span>
+                        </button>
+                        
+                        <div class="form__feedback" id="form-feedback"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <span class="footer__logo">✂</span>
+                    <p class="footer__tagline">Estilo y tradición desde 2008</p>
+                </div>
+                <p class="footer__copy">&copy; 2024 La Barbería. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

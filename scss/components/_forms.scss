@@ -1,0 +1,94 @@
+// ========================================
+// FORMS - Form styles
+// ========================================
+
+.form__group {
+    margin-bottom: $spacing-4;
+}
+
+.form__label {
+    display: block;
+    font-family: $font-primary;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    color: $color-gray-700;
+    margin-bottom: $spacing-2;
+}
+
+.form__input {
+    width: 100%;
+    padding: $spacing-3 $spacing-4;
+    font-family: $font-primary;
+    font-size: $font-size-base;
+    color: $color-gray-800;
+    background-color: $color-white;
+    border: 1px solid $color-gray-300;
+    border-radius: $border-radius-md;
+    transition: all $transition-fast;
+    
+    &::placeholder {
+        color: $color-gray-400;
+    }
+    
+    &:focus {
+        border-color: $color-accent;
+        box-shadow: 0 0 0 3px rgba($color-accent, 0.2);
+    }
+    
+    &:disabled {
+        background-color: $color-gray-100;
+        cursor: not-allowed;
+    }
+    
+    &.is-invalid {
+        border-color: $color-error;
+        
+        &:focus {
+            box-shadow: 0 0 0 3px rgba($color-error, 0.2);
+        }
+    }
+}
+
+.form__textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form__select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23737373' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+    padding-right: $spacing-10;
+}
+
+.form__feedback {
+    margin-top: $spacing-4;
+    padding: $spacing-3 $spacing-4;
+    border-radius: $border-radius-md;
+    font-size: $font-size-sm;
+    display: none;
+    
+    &.is-visible {
+        display: block;
+    }
+    
+    &.is-success {
+        background-color: rgba($color-success, 0.1);
+        color: $color-success;
+        border: 1px solid $color-success;
+    }
+    
+    &.is-error {
+        background-color: rgba($color-error, 0.1);
+        color: $color-error;
+        border: 1px solid $color-error;
+    }
+}
+
+.form__error {
+    font-size: $font-size-xs;
+    color: $color-error;
+    margin-top: $spacing-1;
+}

@@ -1,0 +1,169 @@
+// ========================================
+// TYPOGRAPHY - Font styles and utilities
+// ========================================
+
+// Display fonts (headings)
+h1, h2, h3, h4, h5, h6 {
+    font-family: $font-display;
+    font-weight: $font-weight-bold;
+    line-height: $line-height-tight;
+    color: $color-primary;
+}
+
+h1 {
+    font-size: $font-size-3xl;
+    
+    @include md {
+        font-size: $font-size-4xl;
+    }
+    
+    @include lg {
+        font-size: $font-size-5xl;
+    }
+}
+
+h2 {
+    font-size: $font-size-2xl;
+    
+    @include md {
+        font-size: $font-size-3xl;
+    }
+    
+    @include lg {
+        font-size: $font-size-4xl;
+    }
+}
+
+h3 {
+    font-size: $font-size-xl;
+    
+    @include md {
+        font-size: $font-size-2xl;
+    }
+}
+
+h4 {
+    font-size: $font-size-lg;
+    
+    @include md {
+        font-size: $font-size-xl;
+    }
+}
+
+// Body text
+p {
+    font-family: $font-primary;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-relaxed;
+    color: $color-gray-700;
+}
+
+// Links
+a {
+    font-family: $font-primary;
+    font-weight: $font-weight-medium;
+    color: $color-accent;
+    transition: color $transition-fast;
+    
+    &:hover {
+        color: $color-accent-dark;
+    }
+}
+
+// Lists
+li {
+    font-family: $font-primary;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-normal;
+}
+
+// Blockquotes
+blockquote {
+    font-family: $font-primary;
+    font-style: italic;
+}
+
+// Captions and small text
+caption,
+.small {
+    font-family: $font-primary;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-normal;
+}
+
+// Code and monospace
+code,
+pre,
+.mono {
+    font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Fira Mono', monospace;
+    font-size: 0.9em;
+}
+
+// Font weight utilities
+.font-light {
+    font-weight: $font-weight-light;
+}
+
+.font-regular {
+    font-weight: $font-weight-regular;
+}
+
+.font-medium {
+    font-weight: $font-weight-medium;
+}
+
+.font-bold {
+    font-weight: $font-weight-bold;
+}
+
+// Text align utilities
+.text-center {
+    text-align: center;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.text-right {
+    text-align: right;
+}
+
+// Text transform utilities
+.text-uppercase {
+    text-transform: uppercase;
+}
+
+.text-lowercase {
+    text-transform: lowercase;
+}
+
+.text-capitalize {
+    text-transform: capitalize;
+}
+
+// Text color utilities
+.text-primary {
+    color: $color-primary;
+}
+
+.text-accent {
+    color: $color-accent;
+}
+
+.text-gray {
+    color: $color-gray-600;
+}
+
+.text-white {
+    color: $color-white;
+}
+
+.text-success {
+    color: $color-success;
+}
+
+.text-error {
+    color: $color-error;
+}
